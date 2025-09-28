@@ -1,0 +1,1 @@
+I intend to build E-commerce recommendation system for cross-platform application using ml models.
